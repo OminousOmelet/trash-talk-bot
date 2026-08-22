@@ -2,7 +2,7 @@
 ## A program for generating trash talk responses for bot-controlled opponents in an arena-style fps game.
 
 ## Description
-This is a program for generating various "trash talk" responses for bot-controlled opponents in an arena-style fps game (such as Quake or Unreal Tournament) based on the outcome of engagements.
+This is a program for generating various "trash talk" responses for bot-controlled opponents in an arena-style fps game (such as Quake or Unreal Tournament) based on the outcome of engagements. It listens to a specified address for formatted results, which should be sent to it whenever there is a kill. Based on the results, it prints a trash talk message to the console. By default, these messages are fetched from a list of predefined messages (which can be easily modified). It can also optionally generate a pre-promted LLM response.
 
 ## Motivation
 My inspiration for this project came from my time playing arena shooters in the 90s, where bot opponents had various canned responses, giving them a sense of personality and making the game more engaging. I don't see this in many modern games, so I wanted to create a simple program to simulate it.
