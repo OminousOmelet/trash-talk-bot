@@ -1,17 +1,22 @@
 {
-    "down time": [
-        "Stop hiding",
-        "This map is boring",
-        "Good thing I'm not streaming..."
-    ],
     "bot killed": [
         "Lucky shot!",
         "Bullshit",
         "Try that again"
     ],
+    "bot killed (close fight)": [
+        "I almost had you",
+        "How are you still alive?!",
+        "OMG you're so lucky"
+    ],
     "bot gets kill": [
         "Too easy",
         "Nice try, loser",
         "You mad?"
+    ],
+    "bot gets kill (close fight)": [
+        "gf, close one",
+        "Don't break your keyboard",
+        "gonna tell me how you should've won that one?"
     ]
 }
